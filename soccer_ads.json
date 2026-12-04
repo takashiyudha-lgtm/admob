@@ -21,11 +21,20 @@
     "interval_click": 4,
     "cooldown_seconds": 300
   },
+  "native": {
+    "is_enabled": false,
+    "ad_unit_id": "ca-app-pub-6658570461438784/6766695575",
+    "scroll_interval": 4
+  },
+  "banner": {
+    "is_enabled": false,
+    "ad_unit_id": ""
+  },
   "app_update": {
     "latest_version_code": 6,
     "force_update": false,
     "title": "New Match Update Ready!",
-    "message": "Faster loading, zero-lag gameplay, and full Bluetooth/USB controller support. Update now for the best experience!"
+    "message": "Faster loading, zero-lag gameplay, and full Bluetooth/USB controller support. Update now!"
   },
   "house_ad": {
     "is_active": false,
