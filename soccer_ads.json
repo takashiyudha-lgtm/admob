@@ -21,6 +21,12 @@
     "interval_click": 4,
     "cooldown_seconds": 300
   },
+  "app_update": {
+    "latest_version_code": 6,
+    "force_update": false,
+    "title": "New Match Update Ready!",
+    "message": "Faster loading, zero-lag gameplay, and full Bluetooth/USB controller support. Update now for the best experience!"
+  },
   "house_ad": {
     "is_active": false,
     "show_on_startup": false,
@@ -29,14 +35,5 @@
     "cta_text": "Install Free",
     "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/admob/main/promo_obd2.png",
     "target_package": "com.banadev.tiktok.neoncraft"
-  },
-  "house_ad": {
-    "is_active": false,
-    "show_on_startup": false,
-    "title": "Ninja Action is Ready",
-    "description": "Game Offline is The Best Action",
-    "cta_text": "Install Free",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/blob/main/banner.jpg",
-    "target_package": "com.banadev.nobita.one"
   }
 }
