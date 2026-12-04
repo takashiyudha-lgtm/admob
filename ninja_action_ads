@@ -8,7 +8,7 @@
   "cooldown_seconds": 120,
   "native_id": "ca-app-pub-6658570461438784/9324680385",
   "is_native_enabled": true,
-  "native_interval": 10,
+  "native_interval": 4,
   "banner_id": "ca-app-pub-3940256099942544/6300978111",
   "is_banner_enabled": false,
   "open_app": {
@@ -24,7 +24,7 @@
   "native": {
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/9324680385",
-    "scroll_interval": 10
+    "scroll_interval": 4
   },
   "banner": {
     "is_enabled": false,
