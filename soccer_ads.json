@@ -1,16 +1,15 @@
 {
-  "ads_enabled": true,
+  "ads_enabled": false,
   "open_app_id": "ca-app-pub-6658570461438784/3865884850",
   "is_open_app_enabled": true,
-  "cooldown_seconds": 200,
   "interstitial_id": "ca-app-pub-6658570461438784/7322089142",
   "is_interstitial_enabled": true,
   "interval_click": 4,
-  "cooldown_seconds": 200,
+  "cooldown_seconds": 300,
   "native_id": "ca-app-pub-6658570461438784/6766695575",
   "is_native_enabled": false,
   "native_interval": 4,
-  "banner_id": "ca-app-pub-3940256099942544/6300978111",
+  "banner_id": "",
   "is_banner_enabled": false,
   "open_app": {
     "is_enabled": true,
@@ -20,15 +19,24 @@
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/7322089142",
     "interval_click": 4,
-    "cooldown_seconds": 200
+    "cooldown_seconds": 300
   },
-  "native": {
-    "is_enabled": false,
-    "ad_unit_id": "ca-app-pub-6658570461438784/6766695575",
-    "scroll_interval": 4
+  "house_ad": {
+    "is_active": false,
+    "show_on_startup": false,
+    "title": "OBD2 Car Code Guide & Fix Hint",
+    "description": "Check engine light on? Diagnose car fault codes offline in seconds!",
+    "cta_text": "Install Free",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/admob/main/promo_obd2.png",
+    "target_package": "com.banadev.tiktok.neoncraft"
   },
-  "banner": {
-    "is_enabled": false,
-    "ad_unit_id": "ca-app-pub-3940256099942544/6300978111"
+  "house_ad": {
+    "is_active": false,
+    "show_on_startup": false,
+    "title": "Ninja Action is Ready",
+    "description": "Game Offline is The Best Action",
+    "cta_text": "Install Free",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/blob/main/banner.jpg",
+    "target_package": "com.banadev.nobita.one"
   }
 }
