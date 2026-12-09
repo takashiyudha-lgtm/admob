@@ -4,11 +4,11 @@
   "is_open_app_enabled": true,
   "interstitial_id": "ca-app-pub-6658570461438784/4263925394",
   "is_interstitial_enabled": true,
-  "interval_click": 4,
-  "cooldown_seconds": 300,
+  "interval_click": 2,
+  "cooldown_seconds": 60,
   "native_id": "ca-app-pub-6658570461438784/9324680385",
   "is_native_enabled": false,
-  "native_interval": 4,
+  "native_interval": 6,
   "banner_id": "",
   "is_banner_enabled": false,
   "open_app": {
@@ -18,13 +18,13 @@
   "interstitial": {
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/4263925394",
-    "interval_click": 4,
-    "cooldown_seconds": 300
+    "interval_click": 2,
+    "cooldown_seconds": 60
   },
   "native": {
     "is_enabled": false,
     "ad_unit_id": "ca-app-pub-6658570461438784/9324680385",
-    "scroll_interval": 4
+    "scroll_interval": 6
   },
   "banner": {
     "is_enabled": false,
@@ -38,11 +38,11 @@
   },
   "house_ad": {
     "is_active": true,
-    "show_on_startup": true,
-    "title": "Ultimate Football 2026 Offline",
-    "description": "Play 3D offline championship soccer with full gamepad support!",
+    "show_on_startup": false,
+    "title": "MMA Chicken: Fight Tycoon",
+    "description": "Train, evolve & fight in the 2.5D Rooster MMA Octagon offline!",
     "cta_text": "Play Free",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/admob/main/promo_football.png",
-    "target_package": "com.banadev.wallpaper.forest"
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/img/mma-chicken-fight-tycoon.jpg",
+    "target_package": "com.banadev.mmachicken.sim"
   }
 }
