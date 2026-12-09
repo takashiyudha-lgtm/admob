@@ -4,11 +4,11 @@
   "is_open_app_enabled": true,
   "interstitial_id": "ca-app-pub-6658570461438784/7322089142",
   "is_interstitial_enabled": true,
-  "interval_click": 4,
-  "cooldown_seconds": 300,
+  "interval_click": 2,
+  "cooldown_seconds": 60,
   "native_id": "ca-app-pub-6658570461438784/6766695575",
   "is_native_enabled": false,
-  "native_interval": 4,
+  "native_interval": 6,
   "banner_id": "",
   "is_banner_enabled": false,
   "open_app": {
@@ -18,13 +18,13 @@
   "interstitial": {
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/7322089142",
-    "interval_click": 4,
-    "cooldown_seconds": 300
+    "interval_click": 2,
+    "cooldown_seconds": 60
   },
   "native": {
     "is_enabled": false,
     "ad_unit_id": "ca-app-pub-6658570461438784/6766695575",
-    "scroll_interval": 4
+    "scroll_interval": 6
   },
   "banner": {
     "is_enabled": false,
@@ -37,12 +37,12 @@
     "message": "Faster loading, zero-lag gameplay, and full Bluetooth/USB controller support. Update now!"
   },
   "house_ad": {
-    "is_active": false,
+    "is_active": true,
     "show_on_startup": false,
-    "title": "OBD2 Car Code Guide & Fix Hint",
-    "description": "Check engine light on? Diagnose car fault codes offline in seconds!",
-    "cta_text": "Install Free",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/admob/main/promo_obd2.png",
-    "target_package": "com.banadev.tiktok.neoncraft"
+    "title": "MMA Chicken: Fight Tycoon",
+    "description": "Build your champion fighter & conquer the Octagon offline!",
+    "cta_text": "Play Free",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/img/mma-chicken-fight-tycoon.jpg",
+    "target_package": "com.banadev.mmachicken.sim"
   }
 }
