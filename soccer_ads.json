@@ -1,25 +1,25 @@
 {
   "ads_enabled": true,
   "open_app_id": "ca-app-pub-6658570461438784/3865884850",
-  "is_open_app_enabled": true,
+  "is_open_app_enabled": false,
   "interstitial_id": "ca-app-pub-6658570461438784/7322089142",
   "is_interstitial_enabled": true,
   "interval_click": 2,
-  "cooldown_seconds": 60,
+  "cooldown_seconds": 180,
   "native_id": "ca-app-pub-6658570461438784/6766695575",
   "is_native_enabled": false,
   "native_interval": 6,
   "banner_id": "",
   "is_banner_enabled": false,
   "open_app": {
-    "is_enabled": true,
+    "is_enabled": false,
     "ad_unit_id": "ca-app-pub-6658570461438784/3865884850"
   },
   "interstitial": {
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/7322089142",
     "interval_click": 2,
-    "cooldown_seconds": 60
+    "cooldown_seconds": 180
   },
   "native": {
     "is_enabled": false,
