@@ -4,8 +4,8 @@
   "is_open_app_enabled": false,
   "interstitial_id": "ca-app-pub-6658570461438784/4263925394",
   "is_interstitial_enabled": true,
-  "interval_click": 2,
-  "cooldown_seconds": 90,
+  "interval_click": 4,
+  "cooldown_seconds": 420,
   "native_id": "ca-app-pub-6658570461438784/9324680385",
   "is_native_enabled": false,
   "native_interval": 6,
@@ -18,8 +18,8 @@
   "interstitial": {
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/4263925394",
-    "interval_click": 2,
-    "cooldown_seconds": 90
+    "interval_click": 4,
+    "cooldown_seconds": 420
   },
   "native": {
     "is_enabled": false,
