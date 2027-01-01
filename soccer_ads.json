@@ -38,11 +38,12 @@
   },
   "house_ad": {
     "is_active": true,
+    "enabled": true,
     "show_on_startup": false,
-    "title": "MMA Chicken: Fight Tycoon",
-    "description": "Build your champion fighter & conquer the Octagon offline!",
+    "title": "Block Smash: Neon Puzzle",
+    "description": "Relaxing offline 8x8 neon block puzzle & combo clears!",
     "cta_text": "Play Free",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/img/mma-chicken-fight-tycoon.jpg",
-    "target_package": "com.banadev.mmachicken.sim"
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.brokenscreen.jpg",
+    "target_package": "com.banadev.brokenscreen"
   }
 }
