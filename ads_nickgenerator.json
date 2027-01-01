@@ -15,7 +15,7 @@
     "ad_unit_id": "ca-app-pub-6658570461438784/9536608387",
     "ad_unit_id_production": "ca-app-pub-6658570461438784/YYYYYYYYYY",
     "interval_clicks": 3,
-    "time_interval_seconds": 30
+    "time_interval_seconds": 75
   },
   "native_ad": {
     "is_active": true,
